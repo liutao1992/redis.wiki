@@ -83,10 +83,10 @@ lset key index newValue
 lset listkey 2 java, 该命令将c元素改为java。
 
 **提示**
-> 如果想实现一个栈的功能，我们可以使用命令: LRUSH + LPOP = Stack
-> 如果想实现一个队列的功能，我们可以使用命令: LPUSH + RPOP = Queue
-> 如果想实现一个有固定大小的列表，我们可以使用命令: LPUSH + LTRIM = Capped Collection
-> 如果想实现一个消息队列，我们可以使用命令：LPUSH + BRPOP = MESSAGE Queue。
+- 如果想实现一个栈的功能，我们可以使用命令: LRUSH + LPOP = Stack
+- 如果想实现一个队列的功能，我们可以使用命令: LPUSH + RPOP = Queue
+- 如果想实现一个有固定大小的列表，我们可以使用命令: LPUSH + LTRIM = Capped Collection
+- 如果想实现一个消息队列，我们可以使用命令：LPUSH + BRPOP = MESSAGE Queue。
  
 
 
