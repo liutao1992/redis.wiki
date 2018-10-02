@@ -31,10 +31,12 @@ user:ranking     1                kris
 - zscore key element
 返回元素的分数， 其时间复杂度为o(1).
 
+```
 user:1:ranking  1     kris
                 91    mike
                 200   frank
                 220   chris
                 225   tom
 
+```
 `zscore user:1:ranking tom`
